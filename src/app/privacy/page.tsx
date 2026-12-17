@@ -118,7 +118,7 @@ export default function PrivacyPolicy() {
                             <li><strong>Opt-Out:</strong> Unsubscribe from marketing communications at any time</li>
                         </ul>
                         <p className="text-slate-700 leading-relaxed mt-4">
-                            To exercise these rights, please contact us at <a href="mailto:amir@starnstripesins.com" className="text-red-600 hover:underline font-semibold">amir@starnstripesins.com</a> or call <a href="tel:9548027561" className="text-red-600 hover:underline font-semibold">954-802-7561</a>.
+                            To exercise these rights, please contact us at <a href="mailto:amir@starsnstripesins.com" className="text-red-600 hover:underline font-semibold">amir@starsnstripesins.com</a> or call <a href="tel:9548027561" className="text-red-600 hover:underline font-semibold">954-802-7561</a>.
                         </p>
                     </div>
 
@@ -171,7 +171,7 @@ export default function PrivacyPolicy() {
                                 <strong>Phone:</strong> <a href="tel:9548027561" className="text-red-600 hover:underline">954-802-7561</a>
                             </p>
                             <p className="text-slate-700">
-                                <strong>Email:</strong> <a href="mailto:amir@starnstripesins.com" className="text-red-600 hover:underline">amir@starnstripesins.com</a>
+                                <strong>Email:</strong> <a href="mailto:amir@starsnstripesins.com" className="text-red-600 hover:underline">amir@starsnstripesins.com</a>
                             </p>
                         </div>
                     </div>

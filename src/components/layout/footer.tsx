@@ -86,7 +86,7 @@ export default function Footer(){
                             <span className="font-semibold text-white">Fax:</span> 954-509-8952
                         </p>
                         <p>
-                            <span className="font-semibold text-white">Email:</span> amir@starnstripesins.com
+                            <span className="font-semibold text-white">Email:</span> amir@starsnstripesins.com
                         </p>
                         <p>
                             <span className="font-semibold text-white">Hours:</span> Mon-Fri 9AM-5PM

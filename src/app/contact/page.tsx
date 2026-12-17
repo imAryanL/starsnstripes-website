@@ -161,8 +161,8 @@ export default function ContactPage() {
                                     <div>
                                         <h3 className="font-bold text-blue-900 text-lg">Email</h3>
                                         <p className="text-slate-600 mb-1">For quotes and support.</p>
-                                        <a href="mailto:amir@starnstripesins.com" className="text-red-600 font-bold hover:underline text-lg">
-                                            amir@starnstripesins.com
+                                        <a href="mailto:amir@starsnstripesins.com" className="text-red-600 font-bold hover:underline text-lg">
+                                            amir@starsnstripesins.com
                                         </a>
                                     </div>
                                 </div>
